@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Mode Colors (iPhone Style) -->
+    <color name="dark_background">#000000</color>
+    <color name="number_button">#333333</color>
+    <color name="number_button_pressed">#505050</color>
+    <color name="operator_button">#FF9F0A</color>
+    <color name="operator_button_pressed">#FFB340</color>
+    <color name="function_button">#A5A5A5</color>
+    <color name="function_button_pressed">#D4D4D4</color>
+
+    <!-- Light Mode Colors (iPhone Style) -->
+    <color name="light_background">#F1F2F3</color>
+    <color name="number_button_light">#FFFFFF</color>
+    <color name="number_button_light_pressed">#E5E5E5</color>
+    <color name="operator_button_light">#FF9F0A</color>
+    <color name="operator_button_light_pressed">#FFB340</color>
+    <color name="function_button_light">#D4D4D2</color>
+    <color name="function_button_light_pressed">#ECECEC</color>
+
+    <!-- Common Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
